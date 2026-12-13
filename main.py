@@ -1,9 +1,14 @@
 import os
 
-# Modern Hello World: stakeholders first, greeting second.
-# The YAML priest blesses the indentation.
-# Revised: auth, telemetry, flags — the greeting comes last.
-LINE = 'It needed 400 lines because Hello World now has stakeholders: auth, telemetry, feature flags, and a YAML priest to bless the indentation.'
+# Config-file excuse entry: 400 lines before anyone says hello.
+# Every stakeholder gets a section, every flag gets a default,
+# and somewhere near the end the greeting finally appears.
+# Revision: stakeholders, telemetry, flags, then hello.
+LINE = (
+    "It needed 400 lines because Hello World now has stakeholders: "
+    "auth, telemetry, feature flags, and a YAML priest to bless "
+    "the indentation."
+)
 
 
 def main():
