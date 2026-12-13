@@ -4,6 +4,8 @@ import os
 # Every stakeholder gets a section, every flag gets a default,
 # and somewhere near the end the greeting finally appears.
 # Revision: stakeholders, telemetry, flags, then hello.
+# The config is the product now; the greeting is a feature.
+# Somewhere in those 400 lines, hello is still in there.
 LINE = (
     "It needed 400 lines because Hello World now has stakeholders: "
     "auth, telemetry, feature flags, and a YAML priest to bless "
